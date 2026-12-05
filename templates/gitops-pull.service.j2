@@ -5,6 +5,7 @@ After=network-online.target
 
 [Service]
 Type=oneshot
+Environment=HOME=%h
 ExecStart=/usr/local/bin/gitops-pull
 StandardOutput=journal
 StandardError=journal

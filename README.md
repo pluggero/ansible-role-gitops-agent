@@ -82,7 +82,7 @@ gitops-pull.service` / `journalctl -u gitops-pull.service`; the next
 
 ## Dependencies
 
-None.
+`pluggero.git` (installed automatically via `meta/main.yml`).
 
 ## Example Playbook
 
