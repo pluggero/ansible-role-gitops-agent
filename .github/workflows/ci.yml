@@ -37,7 +37,7 @@ jobs:
           yamllint .
 
       - name: Install molecule role dependencies
-        run: ansible-galaxy install -r molecule/default/requirements.yml
+        run: ansible-galaxy install -r requirements.yml
 
       - name: Run ansible-lint
         run: |

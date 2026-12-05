@@ -1,3 +1,7 @@
 ---
 collections:
   - community.general
+
+roles:
+  - name: pluggero.git
+    version: 1.1.1
