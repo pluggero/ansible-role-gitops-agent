@@ -73,7 +73,7 @@ argument_specs:
         description: Pinned sops version. Checksum is verified dynamically, nothing else to update.
       gitops_agent_age_version:
         type: str
-        default: "1.3.2"
+        default: "1.4.0"
         description: Pinned age/age-keygen version. Checksum is verified dynamically, nothing else to update.
       gitops_agent_ansible_core_version:
         type: str
